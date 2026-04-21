@@ -1,0 +1,9 @@
+<h2>Employees</h2>
+
+<ul>
+{% for emp in employees %}
+    <li>{{ emp.name }} - {{ emp.role }} - {{ emp.salary }}</li>
+{% endfor %}
+</ul>
+
+<a href="/dashboard">Back</a>
